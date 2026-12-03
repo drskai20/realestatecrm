@@ -36,4 +36,5 @@ Thumbs.db
 
 # Logs
 logs/
-*.log
+*.logdatabase.sqlite
+.env
