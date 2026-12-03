@@ -1,0 +1,7 @@
+[deploy]
+dockerfilePath = "./docker-compose.yml"
+restartPolicyType = "on-failure"
+restartPolicyMaxRetries = 10
+
+[build]
+builder = "docker-compose"
